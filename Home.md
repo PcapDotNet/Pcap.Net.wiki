@@ -43,6 +43,10 @@ Not including:
 * DNS
 * HTTP
 
+### Projects based on Pcap.Net
+
+* [Active Intrustion Detection.com](https://www.activeintrusiondetection.com/)
+
 [dotnet]: http://www.microsoft.com/net
 [winpcap]: http://www.winpcap.org/
 [cpluspluscli]: http://en.wikipedia.org/wiki/C%2B%2B/CLI
