@@ -6,6 +6,7 @@ The following items are needed before you can develop Pcap.Net:
 * Microsoft Visual Studio Community 2015. <https://www.visualstudio.com/>
 * JetBrains ReSharper Ultimate 2016.3.1. <http://www.jetbrains.com/resharper>
 * WinPcap 4.1.3. <http://www.winpcap.org>
+* Windows 7 SDKs <https://www.microsoft.com/en-us/download/details.aspx?id=3138>
 * Wireshark 1.12.8. <http://www.wireshark.org>
   * [x32 Downloads page](http://www.wireshark.org/download/win32/all-versions/)
   * [x64 Download page](http://www.wireshark.org/download/win64/all-versions/)
@@ -20,7 +21,7 @@ The following items are needed before you can develop Pcap.Net:
 * Run all the unit tests of PcapDotNet.sln
 * **Problems**:
   * If compilation fails - try to find the problem in the Q&A group or create a new thread.
-  * If tests fail - try to find the problem in the Q&A group  page or create a new thread.
+  * If tests fail - try to find the problem in the Q&A group page or create a new thread.
 
 ## Coding Conventions
 * Warning Level: 4.
