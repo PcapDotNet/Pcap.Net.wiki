@@ -13,7 +13,7 @@
 **Question 5:** How can I do TCP reconstruction using Pcap.Net?  
 **Answer:** All of Pcap.Net features on per packet basis. TCP session reconstruction is currently not implemented within Pcap.Net. Anyone can use Pcap.Net, and following the different TCP field (like sequence and acknowledgement numbers) build a reconstructed TCP session.
 
-**Question 6:** I'm getting a "Could not load file or assembly 'PcapDotNet.Core.dll' or one of its dependencies. The specified module could not be found." error. What should I do?  
+**Question 6:** I'm getting a System.BadImageFormatException with "Could not load file or assembly 'PcapDotNet.Core.dll' or one of its dependencies. The specified module could not be found." error. What should I do?  
 **Answer:** Make sure that you followed the Pcap.Net User Guide. Specifically, see the "Running Pcap.Net applications" section in [[Using Pcap.Net in your programs]].
 
 **Question 7:** How can I parse an ICMP packet?  
