@@ -9,6 +9,7 @@ To create an application that uses Pcap.Net with Microsoft Visual Studio, follow
   * If you want to use .NET Framework 3.5 SP1, you can only use Pcap.Net 0.6.0.
 * Add a reference to PcapDotNet.Base.dll, PcapDotNet.Packets.dll, PcapDotNet.Core.dll and PcapDotNet.Core.Extensions.dll at every project file that uses Pcap.Net.
   * [How to: Add or Remove References in Visual Studio](https://msdn.microsoft.com/en-us/library/wkze6zky(v=vs.100).aspx)
+* Make sure to not prefer 32 bit or 64 bit in your project settings unless necessary.
 
 Look at [[Pcap.Net Tutorial]] for sample programs.
 
