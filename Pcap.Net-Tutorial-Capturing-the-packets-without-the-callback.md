@@ -81,7 +81,7 @@ namespace CapturingThePacketsWithoutTheCallback
                                               packet.Length);
                             break;
                         default:
-                            throw new InvalidOperationException("The result " + result + " shoudl never be reached here");
+                            throw new InvalidOperationException("The result " + result + " should never be reached here");
                     }
                 } while (true);
             }
